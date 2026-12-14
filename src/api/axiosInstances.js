@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const instance=axios.create({
-    baseURL:"http://localhost:3000",
+    baseURL:"https://art-gallery-backend-1-l04o.onrender.com",
     timeout:5000
 })
 
