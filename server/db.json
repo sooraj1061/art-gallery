@@ -1,0 +1,53 @@
+{
+  "artworks": [
+    {
+      "title": "Nature",
+      "artist": "john",
+      "category": "Painting",
+      "imageurl": "https://www.artzolo.com/cdn/shop/files/Beauty-of-Nature-ArtZolo-com-5586.jpg?v=1706734702",
+      "description": "A beautiful nature painting capturing the peaceful charm of the natural world, featuring lush green landscapes, majestic mountains, flowing rivers, and vibrant trees. The harmonious blend of colors and delicate details creates a refreshing atmosphere, bringing the beauty, calmness, and serenity of nature to life.",
+      "id": 1
+    },
+    {
+      "title": "dsfsdf",
+      "artist": "sdfasdf",
+      "category": "Photography",
+      "imageurl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5KbNdZ0Z23QNpvTU5kbGnoyy71Y5grwri4xf7ysZc_g&s=10",
+      "description": "xczxcvzxcv",
+      "id": 2
+    }
+  ],
+  "downloads": [
+    {
+      "title": "Nature",
+      "artist": "john",
+      "category": "Painting",
+      "imageurl": "https://www.artzolo.com/cdn/shop/files/Beauty-of-Nature-ArtZolo-com-5586.jpg?v=1706734702",
+      "description": "A beautiful nature painting capturing the peaceful charm of the natural world, featuring lush green landscapes, majestic mountains, flowing rivers, and vibrant trees. The harmonious blend of colors and delicate details creates a refreshing atmosphere, bringing the beauty, calmness, and serenity of nature to life.",
+      "id": 1,
+      "formatedDate": "14/12/2026,4:15:59 pm",
+      "artworkId": 1
+    },
+    {
+      "title": "dsfsdf",
+      "artist": "sdfasdf",
+      "category": "Photography",
+      "imageurl": "http://res.cloudinary.com/kleggurc/image/upload/v1797245424/vdxjjxamfnwqzpzexutx.png",
+      "description": "xczxcvzxcv",
+      "id": 2,
+      "formatedDate": "14/12/2026,4:20:10 pm",
+      "artworkId": 2
+    }
+  ],
+  "events": [
+    {
+      "title": "annual Day",
+      "date": "2026-12-20",
+      "time": "09:00",
+      "location": "Thrissur",
+      "type": "Art Event",
+      "description": "Art event for all ",
+      "id": 1
+    }
+  ]
+}
